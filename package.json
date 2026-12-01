@@ -1,0 +1,8 @@
+{
+  "name": "awt-prac-08-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node exp7_welcome_server.js"
+  }
+}
